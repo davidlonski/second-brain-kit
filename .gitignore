@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*_enriched.json
+*_chats.json
+enriched_chats.json
+gap_report.json
+live_sync_state.json
+openclaw_sessions.json
+transcripts.json
